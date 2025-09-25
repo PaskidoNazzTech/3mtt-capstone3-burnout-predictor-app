@@ -1,0 +1,21 @@
+Employee ID,Date of Joining,Resource Allocation,Mental Fatigue Score,Designation,Gender,Company Type,WFH Setup Available
+2001,2019-09-08,4,2.2,2,Female,Service,No
+2002,2019-01-27,8,3.5,3,Female,Product,No
+2003,2020-11-01,5,1.4,5,Male,Product,No
+2004,2021-11-24,7,2.7,1,Female,Service,Yes
+2005,2019-02-21,6,2.7,2,Female,Service,No
+2006,2020-05-12,8,3.0,5,Female,Product,No
+2007,2020-10-27,6,2.7,3,Female,Service,No
+2008,2016-04-06,8,2.2,2,Male,Product,No
+2009,2021-12-01,4,2.7,2,Male,Product,Yes
+2010,2023-05-10,9,4.6,4,Male,Product,Yes
+2011,2016-02-17,4,4.8,5,Female,Product,No
+2012,2016-03-14,5,3.0,2,Female,Service,No
+2013,2020-04-17,7,3.5,1,Male,Product,Yes
+2014,2018-07-31,8,1.5,1,Male,Service,Yes
+2015,2022-03-22,8,2.3,4,Female,Product,No
+2016,2016-04-21,8,2.7,2,Female,Service,Yes
+2017,2019-09-25,5,4.5,4,Male,Service,Yes
+2018,2023-12-04,9,2.0,4,Male,Product,Yes
+2019,2022-10-04,7,2.9,4,Male,Product,No
+2020,2023-04-10,6,4.9,2,Female,Service,Yes
